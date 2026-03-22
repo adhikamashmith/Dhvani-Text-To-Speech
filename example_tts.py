@@ -18,6 +18,8 @@ app = Flask(__name__)
 CORS(app)
 
 
+print ("i am testing bot")
+
 
 
 
