@@ -17,6 +17,12 @@ from flask_cors import CORS
 app = Flask(__name__)
 CORS(app)
 
+
+print ("i am testing bot")
+
+
+
+
 # ── Supported languages ────────────────────────────────────────
 SUPPORTED_LANGUAGES = {
     "ar": "Arabic", "da": "Danish", "de": "German", "el": "Greek",
