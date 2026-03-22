@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "chatterbox-tts": {
+      "command": "C:/Users/ASHMITH/Desktop/chatterbox/chatterbox/venv/Scripts/python.exe",
+      "args": [
+        "C:/Users/ASHMITH/Desktop/chatterbox/chatterbox/mcp_server.py"
+      ]
+    }
+  }
+}
+
